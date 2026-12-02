@@ -1,6 +1,6 @@
 # Laravel Rust on Vercel
 
-Minimal Hello World built with [Laravel Rust](https://laravel.com/rust) (`laravel-rust`) and deployed on Vercel via automatic Rust detection (`Cargo.toml` + `src/main.rs`).
+Minimal Hello World built with [Laravel Rust](https://laravel.com/rust) (`laravel-rust`) and deployed on Vercel using Vercel's public Rust Functions runtime (`vercel_runtime` + `api/index.rs` + `vercel.json`).
 
 ## Route
 
@@ -9,10 +9,10 @@ Minimal Hello World built with [Laravel Rust](https://laravel.com/rust) (`larave
 
 ## Run locally
 
-Requires Rust 1.99+.
+Requires Rust 1.99+ and the [Vercel CLI](https://vercel.com/docs/cli).
 
 ```bash
-cargo run
+vercel dev
 ```
 
 ## Deploy to Vercel
